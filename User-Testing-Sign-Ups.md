@@ -10,7 +10,7 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 
 ### 12:30pm Lobby: [ADD YOUR PROJECT HERE]
 * Hadar Ben-Tzur
-* user tester 2
+* emma rae norton
 * user tester 3
 
 ### 12:30pm A/B: [ADD YOUR PROJECT HERE]
