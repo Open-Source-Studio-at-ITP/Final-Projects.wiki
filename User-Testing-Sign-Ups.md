@@ -9,7 +9,7 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 ## Tuesday, November 27
 
 ### 12:30pm Lobby: [ADD YOUR PROJECT HERE]
-* user tester 1
+* Hadar Ben-Tzur
 * user tester 2
 * user tester 3
 
@@ -31,7 +31,7 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 
 ## Tuesday, December 4
 
-### 12:30pm Lobby: [ADD YOUR PROJECT HERE]
+### 12:30pm Lobby: organizer.network ⚡️
 * user tester 1
 * user tester 2
 * user tester 3
