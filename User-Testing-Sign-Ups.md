@@ -8,28 +8,12 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 
 ## Tuesday, November 27
 
-### 12:30pm Lobby: p5 GIF library
+### 12:30pm: p5 GIF library
 * Luna
 * Ahmad
 * Nicolas
 * Hadar Ben-Tzur
 * emma rae norton
-
-### 12:30pm A/B: [ADD YOUR PROJECT HERE]
-* user tester 1
-* user tester 2
-* user tester 3
-
-### 1:40pm Lobby: [ADD YOUR PROJECT HERE]
-* user tester 1
-* user tester 2
-* user tester 3
-
-### 1:40pm A/B: [ADD YOUR PROJECT HERE]
-* user tester 1
-* user tester 2
-* user tester 3
-
 
 ## Tuesday, December 4
 
