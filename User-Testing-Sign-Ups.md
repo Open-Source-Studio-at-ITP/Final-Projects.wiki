@@ -32,7 +32,7 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 ## Tuesday, December 4
 
 ### 12:30pm Lobby: organizer.network ⚡️
-* user tester 1
+* Jiwon Shin
 * user tester 2
 * user tester 3
 
