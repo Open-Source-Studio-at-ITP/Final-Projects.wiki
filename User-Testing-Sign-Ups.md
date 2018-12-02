@@ -6,15 +6,6 @@ User testing in the context of Open Source Studio can mean a variety of differen
 
 As of now there are 8 slots for project user testing. If all of these are taken we can easily add more. If you sign up to have your project tested, you are required to sign up to test someone else's. This can be shared with the ITP student list if students outside of class would like to join for the testing.
 
-## Tuesday, November 27
-
-### 12:30pm: p5 GIF library
-* Luna
-* Ahmad
-* Nicolas
-* Hadar Ben-Tzur
-* emma rae norton
-
 ## Tuesday, December 4
 
 ### 12:30pm Lobby: organizer.network ⚡️
@@ -36,3 +27,12 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 * user tester 1
 * user tester 2
 * user tester 3
+
+## Tuesday, November 27
+
+### 12:30pm: p5 GIF library
+* Luna
+* Ahmad
+* Nicolas
+* Hadar Ben-Tzur
+* emma rae norton
