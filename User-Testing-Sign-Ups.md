@@ -10,10 +10,10 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 
 ### 12:30pm Lobby: organizer.network ⚡️
 * Jiwon Shin
-* user tester 2
+* Guillermo Montecinos
 * user tester 3
 
-### 12:30pm A/B: [ADD YOUR PROJECT HERE]
+### 12:30pm A/B: p5.js website translation
 * user tester 1
 * user tester 2
 * user tester 3
