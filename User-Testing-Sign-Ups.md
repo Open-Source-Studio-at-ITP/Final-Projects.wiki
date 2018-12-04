@@ -16,7 +16,7 @@ As of now there are 8 slots for project user testing. If all of these are taken 
 * Amitabh
 * Ahmad
 
-### 1:40pm Lobby: p5.js website translation
+### 1:40pm Lobby: [p5.js website translation](https://github.com/guillemontecinos/itp_fall_2018_open_source_studio/issues/5)
 * Ilana
 * Camille
 
